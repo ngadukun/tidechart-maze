@@ -1,0 +1,35 @@
+/* The Tidechart — page shell. The game itself is drawn on the canvas. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #06222b radial-gradient(1200px 700px at 50% 38%, #0b3542 0%, #06222b 62%, #04161c 100%);
+  font-family: Georgia, "Times New Roman", serif;
+  color: #e8dcc0;
+}
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 6px;
+}
+#chart {
+  width: min(1268px, 99vw, calc((100vh - 40px) * 1.6));
+  height: auto;
+  aspect-ratio: 1280 / 800;
+  border: 3px solid #b08d4f;
+  border-radius: 10px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 0 6px #0a2e3a, 0 0 90px rgba(32, 140, 150, 0.25);
+  background: #0a2e3a;
+  cursor: crosshair;
+}
+#fallback {
+  margin: 0;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  color: #9fc4c9;
+}
